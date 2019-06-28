@@ -9,7 +9,7 @@
 4. Build
     - git clone https://github.com/BhallaLab/moose-core 
     - cd moose-core 
-    - cmake -G"MSYS Makefiles" -DWITH_BOOST=ON -DPYTHON_EXECUTABLE=C:/msys64/mingw64/bin/python3
+    - cmake -G"MSYS Makefiles" -DWITH_BOOST=ON -DPYTHON_EXECUTABLE=/mingw64/bin/python3
  ..
     - make 
 
